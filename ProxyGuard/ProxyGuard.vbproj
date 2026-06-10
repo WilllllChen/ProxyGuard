@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <RootNamespace>ProxyGuard</RootNamespace>
+        <UseWPF>true</UseWPF>
+        <!-- 必须添加下面这一行 -->
+        <UseWindowsForms>true</UseWindowsForms>
+        <ApplicationIcon>Gemini_Generated_Image_d1afwed1afwed1af.ico</ApplicationIcon>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Import Include="System.Windows"/>
+        <Import Include="System.Windows.Controls"/>
+        <Import Include="System.Windows.Data"/>
+        <Import Include="System.Windows.Documents"/>
+        <Import Include="System.Windows.Input"/>
+        <Import Include="System.Windows.Media"/>
+        <Import Include="System.Windows.Media.Imaging"/>
+        <Import Include="System.Windows.Navigation"/>
+        <Import Include="System.Windows.Shapes"/>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Resource Include="Gemini_Generated_Image_d1afwed1afwed1af.ico">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Resource>
+    </ItemGroup>
+
+</Project>

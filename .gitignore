@@ -1,0 +1,10 @@
+﻿.vs
+.junie
+.idea
+output
+packages
+Debug
+bin
+obj
+*.user
+*.pdb
